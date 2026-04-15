@@ -3,8 +3,47 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    /* Brand palette (raw) */
+    --brand-yellow: 250 181 0; /* #FAB500 */
+    --brand-orange: 221 70 34; /* #DD4622 */
+    --ink: 39 29 20; /* #271D14 — warm near-black */
+    --jet: 7 3 0; /* #070300 — absolute dark */
+    --paper: 233 233 234; /* #E9E9EA */
+    --white: 255 255 255;
+
+    /* Semantic tokens — light mode (default) */
+    --background: var(--white);
+    --foreground: var(--ink);
+    --muted: var(--paper);
+    --muted-foreground: 99 92 84;
+    --accent: var(--brand-yellow);
+    --accent-foreground: var(--ink);
+    --destructive: var(--brand-orange);
+    --destructive-foreground: var(--white);
+    --border: 220 220 222;
+    --ring: var(--brand-yellow);
+  }
+
+  [data-theme="dark"] {
+    --background: var(--jet);
+    --foreground: var(--paper);
+    --muted: var(--ink);
+    --muted-foreground: 180 175 170;
+    --accent: var(--brand-yellow);
+    --accent-foreground: var(--ink);
+    --destructive: var(--brand-orange);
+    --destructive-foreground: var(--white);
+    --border: 60 50 42;
+    --ring: var(--brand-yellow);
+  }
+
   html {
     font-family: var(--font-body), system-ui, sans-serif;
+  }
+  body {
+    background-color: rgb(var(--background));
+    color: rgb(var(--foreground));
   }
 }
 
