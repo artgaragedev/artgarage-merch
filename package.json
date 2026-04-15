@@ -1,0 +1,31 @@
+{
+  "name": "art-garage-merch",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Art Garage merch e-commerce monorepo (Medusa v2 + Next.js 14)",
+  "scripts": {
+    "dev": "pnpm -r --parallel --filter=./apps/* dev",
+    "dev:backend": "pnpm --filter backend dev",
+    "dev:storefront": "pnpm --filter storefront dev",
+    "build": "pnpm -r --filter=./apps/* build",
+    "lint": "pnpm -r --filter=./apps/* lint",
+    "infra:up": "docker compose up -d",
+    "infra:down": "docker compose down",
+    "infra:reset": "docker compose down -v && docker compose up -d"
+  },
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=9"
+  },
+  "packageManager": "pnpm@10.33.0",
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@medusajs/telemetry",
+      "@swc/core",
+      "esbuild",
+      "msgpackr-extract",
+      "protobufjs",
+      "unrs-resolver"
+    ]
+  }
+}
