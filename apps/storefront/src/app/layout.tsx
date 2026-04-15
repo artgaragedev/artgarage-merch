@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { aktivGrotesk, montserrat } from "@/fonts";
+import { cn } from "@/lib/utils";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -13,8 +14,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="ru" className={`${aktivGrotesk.variable} ${montserrat.variable}`}>
-      <body className="font-body antialiased">{children}</body>
+    <html
+      lang="ru"
+      className={cn(aktivGrotesk.variable, montserrat.variable)}
+    >
+      <body className="font-body antialiased bg-background text-foreground">
+        {children}
+      </body>
     </html>
   );
 }

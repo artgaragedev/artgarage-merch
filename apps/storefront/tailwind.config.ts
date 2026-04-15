@@ -1,9 +1,7 @@
 import type { Config } from "tailwindcss";
 
-/** RGB CSS var → tailwind color (supports opacity via `<alpha-value>`) */
-const rgb = (cssVar: string) => `rgb(var(${cssVar}) / <alpha-value>)`;
-
 const config: Config = {
+  darkMode: ["class", '[data-theme="dark"]'],
   content: [
     "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
@@ -12,41 +10,58 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Brand palette (raw — use sparingly, prefer semantic tokens below)
+        // Brand palette (raw — use when you explicitly want the brand color)
         brand: {
-          yellow: rgb("--brand-yellow"),
-          orange: rgb("--brand-orange"),
+          yellow: "var(--brand-yellow)",
+          orange: "var(--brand-orange)",
         },
-        ink: rgb("--ink"),
-        jet: rgb("--jet"),
-        paper: rgb("--paper"),
+        ink: "var(--ink)",
+        jet: "var(--jet)",
+        paper: "var(--paper)",
 
-        // Semantic tokens — use these in components
-        background: rgb("--background"),
-        foreground: rgb("--foreground"),
+        // Semantic tokens (prefer these in components)
+        background: "var(--background)",
+        foreground: "var(--foreground)",
+        card: {
+          DEFAULT: "var(--card)",
+          foreground: "var(--card-foreground)",
+        },
+        popover: {
+          DEFAULT: "var(--popover)",
+          foreground: "var(--popover-foreground)",
+        },
+        primary: {
+          DEFAULT: "var(--primary)",
+          foreground: "var(--primary-foreground)",
+        },
+        secondary: {
+          DEFAULT: "var(--secondary)",
+          foreground: "var(--secondary-foreground)",
+        },
         muted: {
-          DEFAULT: rgb("--muted"),
-          foreground: rgb("--muted-foreground"),
+          DEFAULT: "var(--muted)",
+          foreground: "var(--muted-foreground)",
         },
         accent: {
-          DEFAULT: rgb("--accent"),
-          foreground: rgb("--accent-foreground"),
+          DEFAULT: "var(--accent)",
+          foreground: "var(--accent-foreground)",
         },
         destructive: {
-          DEFAULT: rgb("--destructive"),
-          foreground: rgb("--destructive-foreground"),
+          DEFAULT: "var(--destructive)",
+          foreground: "var(--destructive-foreground)",
         },
-        border: rgb("--border"),
-        ring: rgb("--ring"),
+        border: "var(--border)",
+        input: "var(--input)",
+        ring: "var(--ring)",
       },
       fontFamily: {
         display: ["var(--font-display)", "system-ui", "sans-serif"],
         body: ["var(--font-body)", "system-ui", "sans-serif"],
       },
       borderRadius: {
-        lg: "0.75rem",
-        md: "0.5rem",
-        sm: "0.25rem",
+        lg: "var(--radius)",
+        md: "calc(var(--radius) - 2px)",
+        sm: "calc(var(--radius) - 4px)",
       },
     },
   },
