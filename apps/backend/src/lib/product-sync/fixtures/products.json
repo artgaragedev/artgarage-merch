@@ -1,0 +1,85 @@
+[
+  {
+    "external_id": "AG-TSHIRT-001",
+    "handle": "art-garage-classic-tee",
+    "title": "Art Garage Classic Tee",
+    "subtitle": "Heavy cotton, oversized fit",
+    "description": "Signature art-garage oversized tee. 100% heavy cotton, boxy fit, screen-printed logo.",
+    "status": "published",
+    "category": "Apparel",
+    "tags": ["tee", "classic", "unisex"],
+    "thumbnail": "https://placehold.co/800x800/111/fff?text=AG+Tee",
+    "images": [
+      "https://placehold.co/800x800/111/fff?text=AG+Tee+Front",
+      "https://placehold.co/800x800/222/fff?text=AG+Tee+Back"
+    ],
+    "options": [{ "title": "Size", "values": ["S", "M", "L", "XL"] }],
+    "variants": [
+      { "sku": "AG-TSHIRT-001-S", "title": "S", "prices": [{ "currency_code": "mdl", "amount": 450 }], "stock": 12, "options": { "Size": "S" } },
+      { "sku": "AG-TSHIRT-001-M", "title": "M", "prices": [{ "currency_code": "mdl", "amount": 450 }], "stock": 20, "options": { "Size": "M" } },
+      { "sku": "AG-TSHIRT-001-L", "title": "L", "prices": [{ "currency_code": "mdl", "amount": 450 }], "stock": 18, "options": { "Size": "L" } },
+      { "sku": "AG-TSHIRT-001-XL", "title": "XL", "prices": [{ "currency_code": "mdl", "amount": 450 }], "stock": 7, "options": { "Size": "XL" } }
+    ]
+  },
+  {
+    "external_id": "AG-HOODIE-002",
+    "handle": "art-garage-shop-hoodie",
+    "title": "Shop Hoodie",
+    "subtitle": "Heavyweight fleece, garage-ready",
+    "description": "Heavyweight 450gsm fleece hoodie. Kangaroo pocket, double-stitched cuffs, embroidered chest mark.",
+    "status": "published",
+    "category": "Apparel",
+    "tags": ["hoodie", "fleece", "unisex"],
+    "thumbnail": "https://placehold.co/800x800/0a0a0a/f5f5f5?text=Hoodie",
+    "images": ["https://placehold.co/800x800/0a0a0a/f5f5f5?text=Hoodie"],
+    "options": [{ "title": "Size", "values": ["M", "L", "XL"] }],
+    "variants": [
+      { "sku": "AG-HOODIE-002-M", "title": "M", "prices": [{ "currency_code": "mdl", "amount": 1290 }], "stock": 9, "options": { "Size": "M" } },
+      { "sku": "AG-HOODIE-002-L", "title": "L", "prices": [{ "currency_code": "mdl", "amount": 1290 }], "stock": 14, "options": { "Size": "L" } },
+      { "sku": "AG-HOODIE-002-XL", "title": "XL", "prices": [{ "currency_code": "mdl", "amount": 1290 }], "stock": 6, "options": { "Size": "XL" } }
+    ]
+  },
+  {
+    "external_id": "AG-CAP-003",
+    "handle": "art-garage-trucker-cap",
+    "title": "Trucker Cap",
+    "description": "6-panel trucker with mesh back and curved brim. One-size, snapback.",
+    "status": "published",
+    "category": "Accessories",
+    "tags": ["cap", "accessory"],
+    "thumbnail": "https://placehold.co/800x800/1a1a1a/ff6a00?text=Cap",
+    "images": ["https://placehold.co/800x800/1a1a1a/ff6a00?text=Cap"],
+    "options": [{ "title": "Size", "values": ["One size"] }],
+    "variants": [
+      { "sku": "AG-CAP-003-OS", "title": "One size", "prices": [{ "currency_code": "mdl", "amount": 350 }], "stock": 30, "options": { "Size": "One size" } }
+    ]
+  },
+  {
+    "external_id": "AG-MUG-004",
+    "handle": "art-garage-enamel-mug",
+    "title": "Enamel Mug",
+    "description": "350ml steel enamel mug with black rim. Camp-ready.",
+    "status": "published",
+    "category": "Home",
+    "tags": ["mug", "gift"],
+    "thumbnail": "https://placehold.co/800x800/fafafa/111?text=Mug",
+    "images": ["https://placehold.co/800x800/fafafa/111?text=Mug"],
+    "variants": [
+      { "sku": "AG-MUG-004-STD", "title": "350ml", "prices": [{ "currency_code": "mdl", "amount": 180 }], "stock": 50 }
+    ]
+  },
+  {
+    "external_id": "AG-STICKER-005",
+    "handle": "art-garage-sticker-pack",
+    "title": "Sticker Pack",
+    "description": "Set of 5 vinyl stickers, weatherproof. Random selection from current series.",
+    "status": "published",
+    "category": "Accessories",
+    "tags": ["sticker", "gift"],
+    "thumbnail": "https://placehold.co/800x800/ff6a00/111?text=Stickers",
+    "images": ["https://placehold.co/800x800/ff6a00/111?text=Stickers"],
+    "variants": [
+      { "sku": "AG-STICKER-005-PACK", "title": "Pack of 5", "prices": [{ "currency_code": "mdl", "amount": 90 }], "stock": 200 }
+    ]
+  }
+]
