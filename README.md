@@ -36,10 +36,10 @@ pnpm infra:up          # Postgres + Redis + MinIO
 pnpm dev               # backend + storefront in parallel
 ```
 
-- Backend:    http://localhost:9000
-- Admin:      http://localhost:9000/app
+- Backend:    http://localhost:9009
+- Admin:      http://localhost:9009/app
 - Storefront: http://localhost:8000
-- MinIO UI:   http://localhost:9001  (minio / minio12345)
+- MinIO UI:   http://localhost:9003  (minio / minio12345)
 
 ## Useful
 
